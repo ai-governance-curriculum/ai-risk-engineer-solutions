@@ -2,7 +2,7 @@
 
 AI Governance Curriculum · Level 25 · [learning](https://github.com/ai-governance-curriculum/ai-risk-engineer-learning) · [solutions](https://github.com/ai-governance-curriculum/ai-risk-engineer-solutions)
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
 **Overall: 88%**
 
@@ -22,11 +22,11 @@ _Generated 2026-11-22 by `aicg org completeness`._
 | `mod-105-adversarial-ml-and-robustness` | ✅ Complete | 38,451 | 6 | 5 | — | 5/5 |
 | `mod-106-fairness-bias-and-explainability-engineering` | ✅ Complete | 44,181 | 6 | 6 | — | 6/6 |
 | `mod-107-privacy-risk-engineering` | ✅ Complete | 46,468 | 6 | 5 | — | 5/5 |
-| `mod-108-guardrail-engineering-and-effectiveness` | ✅ Complete | 30,265 | 6 | 6 | — | 6/6 |
-| `mod-109-continuous-monitoring-and-risk-register-integration` | ✅ Complete | 27,131 | 6 | 5 | — | 0/5 |
-| `mod-110-model-risk-management-and-supply-chain` | ✅ Complete | 28,897 | 6 | 6 | — | 6/6 |
-| `mod-111-incident-response-and-postmortems` | ✅ Complete | 27,829 | 6 | 5 | — | 5/5 |
-| `mod-112-cross-functional-ai-risk-program-and-communication` | ✅ Complete | 27,345 | 6 | 6 | — | 6/6 |
+| `mod-108-guardrail-engineering-and-effectiveness` | ✅ Complete | 49,614 | 6 | 6 | — | 6/6 |
+| `mod-109-continuous-monitoring-and-risk-register-integration` | ✅ Complete | 45,596 | 6 | 5 | — | 0/5 |
+| `mod-110-model-risk-management-and-supply-chain` | ✅ Complete | 49,025 | 6 | 6 | — | 6/6 |
+| `mod-111-incident-response-and-postmortems` | ✅ Complete | 47,759 | 6 | 5 | — | 5/5 |
+| `mod-112-cross-functional-ai-risk-program-and-communication` | ✅ Complete | 51,258 | 6 | 6 | — | 6/6 |
 
 ## How this is calculated
 
