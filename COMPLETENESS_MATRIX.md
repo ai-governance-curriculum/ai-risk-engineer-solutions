@@ -2,21 +2,21 @@
 
 AI Governance Curriculum · Level 25 · [learning](https://github.com/ai-governance-curriculum/ai-risk-engineer-learning) · [solutions](https://github.com/ai-governance-curriculum/ai-risk-engineer-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
-**Overall: 88%**
+**Overall: 92%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 12/12 modules complete |
-| Solutions | `████████░░` 77% | 50/65 exercises solved |
+| Solutions | `████████░░` 85% | 55/65 exercises solved |
 
 ## Modules
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
 | `mod-101-ai-risk-frameworks-and-position` | ✅ Complete | 21,932 | 6 | 5 | — | 5/5 |
-| `mod-102-harm-modelling-and-risk-taxonomy` | ✅ Complete | 26,285 | 6 | 5 | — | 0/5 |
+| `mod-102-harm-modelling-and-risk-taxonomy` | ✅ Complete | 26,285 | 6 | 5 | — | 5/5 |
 | `mod-103-risk-quantification-and-registers` | ✅ Complete | 35,460 | 7 | 5 | — | 0/5 |
 | `mod-104-llm-red-teaming-and-attack-engineering` | ✅ Complete | 39,927 | 6 | 6 | — | 6/6 |
 | `mod-105-adversarial-ml-and-robustness` | ✅ Complete | 38,451 | 6 | 5 | — | 5/5 |
